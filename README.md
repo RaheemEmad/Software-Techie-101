@@ -172,7 +172,7 @@ software-techie-101/
 ### 🎨 Frontend, CSS & Design
 
 <details>
-<summary>34 links (reading, tools, videos) — click to expand</summary>
+<summary>35 links (reading, tools, videos) — click to expand</summary>
 
 **Reading**
 - [How to Report Errors in Forms](https://www.nngroup.com/articles/errors-forms-design-guidelines/)
@@ -210,6 +210,7 @@ software-techie-101/
 - [Webframes](https://webframe.xyz/)
 - [Vite 3.0 vs. Create React App: Comparison and Migration Guide](https://blog.logrocket.com/vite-3-vs-create-react-app-comparison-migration-guide/)
 - [Jamstack Glossary](https://jamstack.org/glossary/atomic/)
+- [SpokesX Video SEO Schema & Sitemap Generator](https://www.spokesx.com/tools/video-seo-schema-generator)
 
 **Videos**
 - [Vue Documentary](https://www.youtube.com/watch?v=OrxmtDw4pVI)
