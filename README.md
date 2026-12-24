@@ -226,7 +226,7 @@ software-techie-101/
 <sub>devops, architecture, and tooling that isn't specifically a "web" thing.</sub>
 
 <details>
-<summary>25 links — click to expand</summary>
+<summary>26 links — click to expand</summary>
 
 - [Your Old Laptop Is Your New Database Server](https://dzone.com/articles/your-old-laptop-is-your-new-database-server)
 - [Understand MVC Architecture in 5 mins](https://www.crio.do/blog/understand-mvc-architecture/)
@@ -246,6 +246,7 @@ software-techie-101/
 - [JSON Hero](https://blog.jsonhero.io/introducing-json-hero)
 - [BestJSON JSON Diff](https://bestjson.com/json-diff)
 - [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser)
+- [Health Vietnam Open Clinical MCP & Tools](https://github.com/healthvietnam/healthvietnam.com)
 - [Learn Git (interactive)](https://learngitbranching.js.org/)
 - [Code Masry](http://codemasry.com/)
 - [Learn Cantrill](https://www.youtube.com/c/LearnCantrill/playlists)
